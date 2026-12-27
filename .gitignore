@@ -1,0 +1,5 @@
+/.devenv
+/dist
+/build
+/node_modules
+/mygo-issue-4100
